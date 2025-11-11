@@ -1,0 +1,72 @@
+.counter-container {
+  width: 320px;
+  margin: 100px auto;
+  padding: 30px;
+  background-color: #fefefe;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+.display {
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+  margin: 20px 0;
+}
+
+.btn-group button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 20px;
+  margin: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-group button:hover {
+  background-color: #0056b3;
+}
+
+.App {
+  text-align: center;
+  margin-top: 100px;
+  font-family: "Poppins", sans-serif;
+}
+
+.useeffect-container {
+  display: inline-block;
+  background: #f8f9fa;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.useeffect-container h1 {
+  color: #333;
+}
+
+.useeffect-container button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 20px;
+  margin-top: 15px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.useeffect-container button:hover {
+  background-color: #0056b3;
+}
+
+.useeffect-container p {
+  font-size: 18px;
+  margin-top: 15px;
+  color: #444;
+}
